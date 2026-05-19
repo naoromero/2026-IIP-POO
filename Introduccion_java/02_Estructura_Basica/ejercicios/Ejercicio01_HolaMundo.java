@@ -25,6 +25,10 @@ public class Ejercicio01_HolaMundo {
     public static void main(String[] args) {
 
         // TODO: Escribe tu código aquí
-
+        String name = "Naomy";
+        System.out.println("===============================");
+        System.out.println("Hola, me llamo ", name);
+        System.out.println("Estoy aprendiendo Java");
+        System.out.println("==============================="
     }
 }
